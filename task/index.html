@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Guide</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Header -->
+    <header>
+      <nav id="nav" class="navbar navbar-expand-lg bg-transparent">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">EVENT CENTER</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  OUR Premiums
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">SILVER</a></li>
+                  <li><a class="dropdown-item" href="#">GOLD</a></li>
+                  <li><a class="dropdown-item" href="#">PLATINUM</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Transport</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Hotels</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Blogs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Support</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <img class="home" src="/task/img1.jpg" alt="" />
+
+      <!-- Button trigger modal -->
+      <button
+        id="button"
+        type="button"
+        class="btn btn"
+        data-bs-toggle="modal"
+        data-bs-target="#exampleModal"
+      >
+        ENQUIRY
+      </button>
+
+      <!-- Modal -->
+      <div
+        class="modal fade"
+        id="exampleModal"
+        tabindex="-1"
+        aria-labelledby="exampleModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">
+                PLEASE SHARE YOUR DETAILS
+              </h1>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <input class="input" type="text" placeholder="Name" /> <br />
+              <div>
+                <input class="input" type="email" placeholder="Email" />
+              </div>
+              <div><input class="input" type="tel" placeholder="Mobile" /></div>
+              <div>
+                <input class="input" type="text" placeholder="Members" />
+              </div>
+              <div>
+                <input class="input" type="text" placeholder="Messages" />
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                CLOSE
+              </button>
+              <button role="button" class="btn btn-primary">BUTTON</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2 class="header-h2">
+        Travel <br />
+        for enough <br />YOU meet yourself
+      </h2>
+    </header>
+    <!-- Mian -->
+    <main id="main">
+      <div>
+        <h2 class="main-h2">HONEYMOON PACKAGES</h2>
+      </div>
+      <div class="cards">
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="a-man-walking-across-a-wooden-bridge-over-a-stream-ai-generated-free-photo.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Adventure in Nature</h5>
+            <p class="card-text">
+              (03 Nights / 04 Days) <br />
+              Discover breathtaking landscapes and create unforgettable memories
+              on a scenic outdoor adventure.
+            </p>
+            <a href="#" class="btn btn-primary">BOOK NOW</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="mntescp.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Mountain Escape</h5>
+            <p class="card-text">
+              (04 Nights / 05 Days) <br />
+              Unwind amidst rocky hills and serene surroundings, perfect for
+              trekking and peaceful getaways.
+            </p>
+            <a href="#" class="btn btn-primary">BOOK NOW</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="beach.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Tropical Beach Retreat</h5>
+            <p class="card-text">
+              (05 Nights / 06 Days) <br />
+              Relax by turquoise waters and golden sands in a paradise perfect
+              for romance and leisure.
+            </p>
+            <a href="#" class="btn btn-primary">BOOK NOW</a>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="sky.webp"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Sky High Adventure</h5>
+            <p class="card-text">
+              (04 Nights / 05 Days) <br />
+              Soar above stunning valleys with hot air balloon rides and
+              majestic mountain views.
+            </p>
+            <a href="#" class="btn btn-primary">BOOK NOW</a>
+          </div>
+        </div>
+      </div>
+      <button id="button-2" class="btn btn-primary">MORE PACKAGES</button>
+      <h2 class="spcl">SPECIAL KERALA FESTIVAL TOURS</h2>
+
+      <div class="pics">
+        <div id="carouselExampleCaptions" class="carousel slide">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="Theyyam_of_Kerala_3.jpg" class="d-block w-100" alt="..." />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>THEYYAM</h5>
+                <p>A vibrant ritual art form of North Kerala</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="kadhakali.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>KADHAKALI</h5>
+                <p>Classical Dance Drama of Kerala</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="-india-puliyattam.webp"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>PULIYATTAM</h5>
+                <p>The Tiger Dance of Kerala</p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <div class="tiruvathira">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/ba_3PUwKcCg?si=HY86NKaiOwwnKZjY"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <img width="30%" src="thiruvathira.webp" alt="" />
+      </div>
+      
+      <h2 style="text-align: center; margin-top: 50px">NORTH INDIAN TOURS</h2>
+      <div class="tour">
+        <div class="card" style="width: 18rem">
+          <img
+            style="border: 1px; padding: 20px; border-radius: 5px"
+            height="200px"
+            src="Red-Fort-Old-Delhi-India.webp"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <p style="text-align: center;font-size: 20px;" class="card-text">Red Fort</p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            style="border: 1px; padding: 20px; border-radius: 5px"
+            height="200px"
+            src="india gate.webp"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <p style="text-align: center;font-size: 20px;" class="card-text">India Gate</p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            style="border: 1px; padding: 20px; border-radius: 5px"
+            height="200px"
+            src="tajmahal.webp"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <p style="text-align: center;font-size: 20px;" class="card-text">Taj Mahal</p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            style="border: 1px; padding: 20px; border-radius: 5px"
+            height="200px"
+            src="budha park.webp"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <p style="text-align: center;font-size: 20px;" class="card-text">Buddha Park of Ravangla</p>
+          </div>
+        </div>
+      </div>
+      <hr style="margin-top: 50px;">
+
+      <div style="text-align: center; margin-top: 50px">
+        <h2>OUR PREMIUM FEATURES</h2>
+        <p
+          style="font-style: italic; font-size: 20px; color: rgb(84, 144, 228)"
+        >
+          we will make your dreams come true
+        </p>
+      </div>
+
+      <div
+        style="
+          display: flex;
+          justify-content: space-evenly;
+          align-items: center;
+        "
+      >
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="bike ride.webp"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 style="text-align: center" class="card-title">BIKE RIDE</h5>
+          </div>
+          <div style="text-align: center" class="card-body">
+            <a style="text-decoration: none" href="#" class="card-link"
+              >Learn More</a
+            >
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="-Campfire.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 style="text-align: center" class="card-title">CAMP FIRE</h5>
+          </div>
+          <div style="text-align: center" class="card-body">
+            <a style="text-decoration: none" href="#" class="card-link"
+              >Learn More</a
+            >
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="24x7.avif"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 style="text-align: center" class="card-title">24*7 SUPPORT</h5>
+          </div>
+          <div style="text-align: center" class="card-body">
+            <a style="text-decoration: none" href="#" class="card-link"
+              >Learn More</a
+            >
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img
+            height="200px"
+            src="tour guide.webp"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 style="text-align: center" class="card-title">TOUR GUIDE</h5>
+          </div>
+          <div style="text-align: center" class="card-body">
+            <a style="text-decoration: none" href="#" class="card-link"
+              >Learn More</a
+            >
+          </div>
+        </div>
+      </div>
+      <hr style="margin-top: 50px;">
+      <p
+        style="
+          text-align: center;
+          margin-top: 50px;
+          font-size: 20px;
+          font-style: italic;
+          color: black;
+        "
+      >
+        <i class="fa-solid fa-inbox"></i> <br />
+        Our customers love
+      </p>
+      <div
+        style="
+          display: flex;
+          justify-content: space-evenly;
+          align-items: center;
+          margin-top: 50px;
+        "
+      >
+        <div class="card" style="width: 18rem">
+          <img src="cp1.webp" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <p style="text-align: center" class="card-text">
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-regular fa-star" style="color: green"></i>
+            </p>
+            <p style="text-align: center">
+              Michael & Jenny <br />
+              "We created lots of wonderful memories and the trip was so nice."
+            </p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img src="cp2.webp" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <p style="text-align: center" class="card-text">
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-regular fa-star" style="color: green"></i>
+            </p>
+            <p style="text-align: center">
+              Rohith & Amrutha <br />
+              "A truly satisfying experience. Travel Guide have a great
+              coordination.""
+            </p>
+          </div>
+        </div>
+        <div class="card" style="width: 18rem">
+          <img src="cp3.webp" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <p style="text-align: center" class="card-text">
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-solid fa-star" style="color: green"></i>
+              <i class="fa-regular fa-star" style="color: green"></i>
+            </p>
+            <p style="text-align: center">
+              James & Anna <br />
+              "They have really good packages at reasonable rates."
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      style="
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 80px;
+        background-image: linear-gradient(
+          to right,
+          rgb(208, 206, 204),
+          rgb(160, 159, 158),
+          rgb(117, 117, 117)
+        );
+      "
+    >
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          margin-top: 30px;
+          width: 100%;
+          margin-bottom: 20px;
+        "
+      >
+        <a class="link" href=""><h3>ABOUT US</h3></a>
+        <a class="link" href="">Our Company</a>
+        <a class="link" href="">Our Management</a>
+        <a class="link" href="">Connections</a>
+        <a class="link" href="">Annual Report</a>
+        <a class="link" href="">Our Network</a>
+      </div>
+      <div style="width: 100%; margin-top: 60px">
+        <h3>SOCIAL MEDIA</h3>
+        <div style="margin-left: 40px; text-decoration: none">
+          <a class="link2" href=""><i class="fa-brands fa-facebook-f"></i></a>
+          <a class="link2" href=""><i class="fa-brands fa-instagram"></i></a>
+          <a class="link2" href=""><i class="fa-brands fa-twitter"></i></a>
+          <a class="link2" href=""><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <img
+          style="margin-top: 30px; border-radius: 15px"
+          width="40%"
+          src="./images/explore.avif"
+          alt=""
+        />
+      </div>
+    </footer>
+  </body>
+</html>

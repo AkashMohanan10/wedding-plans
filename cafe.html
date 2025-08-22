@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cafe.css">
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Mozilla+Headline:wght@200..700&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+ <body>
+
+
+    <div id="container">
+        <!-- navigation bar -->
+        <nav>
+            <!-- logo -->
+            <img src="CAFE.jpg" alt="logo" class="logo">
+
+            <!-- links -->
+
+            <ul>
+                <li class="list-items">
+                    <a class="links" href="">HOME</a>
+                </li>
+
+                <li class="list-items">
+                    <a class="links" href="">MENU</a>
+                </li>
+
+                <li class="list-items">
+                    <a class="links" href="">ABOUT US</a>
+                </li>
+
+                <li class="list-items">
+                    <a class="links" href="">CONTACT</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- home -->
+
+        <section id="home">
+            <div class="homeContents">
+                <h1 class="animate__animated animate__slideInUp" id="username">OREO <span id="lname">CAFE</span></h1>
+                <p id="userdetails">
+                    Oreo Café is a cozy, modern spot designed for anyone who loves the perfect blend of coffee and cookies. <br> Our signature drinks and desserts all draw inspiration from the beloved Oreo, combining creamy textures, rich flavors, and a touch of nostalgia. <br> Whether you’re here for a morning latte, an indulgent milkshake, or a freshly baked Oreo-inspired pastry, every item is crafted to bring comfort and delight.
+                    </p>
+
+            </div>
+
+            <div  data-aos="zoom-out-right" class="homeimages">
+                <img class="group1" id="shape" src="cafe1.png" alt="shape">
+                
+
+            </div>
+
+        
+        </section>
+  
+        
+<!-- menu -->
+        <section id="menu">
+            <div class="sectionHead">
+                <h2 class="mainHead">MENU</h2>
+                <SPan class="subHead">ITEMS</SPan>
+            </div>
+            <div class="menuBody">
+                 <div 
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000" class="menuImage" >
+                    <img src="/cafe2.jpg" alt="">
+
+                </div>
+                <div class="menuContent">
+                    <p> This coffee menu features nine favorites, from bold Americano and Espresso to creamy Mocha, Cappuccino, and Latte, plus cool options like Frappe, Dalgona Coffee, and Iced Coffee, with Hot Chocolate for a cozy treat.</p>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT US -->
+
+        <section id="about">
+            <div class="sectionHead">
+                <h2 class="mainHead">ABOUT US</h2>
+                <span class="subHead">oreo cafe</span>
+                    
+                
+            </div>
+            <div class="aboutBody">
+                 <div data-aos="fade-up"
+     data-aos-anchor-placement="top-center"  class="aboutImage">
+                    <img src="/cafe5.jpg" alt="">
+
+
+                </div>
+                <div class="aboutContent">
+                    <p>Oreo Café
+At Oreo Café, we serve happiness in every bite. From creamy Oreo shakes to tasty snacks and fresh coffee, our cozy spot is perfect for friends, family, and sweet moments. </p>
+                    
+                </div>
+                
+            </div>
+        </section>
+
+          <!-- contact -->
+         <section id="contact">
+        <div class="sectionHead">
+                <h2 class="mainHead">CONTACTS</h2>
+                <span class="subHead">My contacts</span>
+            </div>
+            <div class="iconcollections">
+                <!-- linked in -->
+                 <div class="icon">
+                    <a href="" target="_blank"><i class="fa-brands fa-linkedin-in brands"></i></a>
+                 </div>
+                 <!--github  -->
+                 <div class="icon"><a href="" target="_blank"><i class="fa-brands fa-github brands"></i></a></div>
+
+                 <!-- facebook -->
+                 <div class="icon"><a href="" target="_blank"><i class="fa-brands fa-facebook-f brands"></i></a></div>
+
+                 <!--whatsapp  -->
+                 <div class="icon"><a href="" target="_blank"><i class="fa-brands fa-whatsapp brands"></i></a></div>
+
+                 <!-- insta -->
+                 <div class="icon"><a href="" target="_blank"><i class="fa-brands fa-instagram brands"></i></a></div>
+
+                 <!-- twitter -->
+                  <div class="icon"><a href="" target="_blank"><i class="fa-brands fa-x-twitter brands"></i></a></div>
+                 
+            </div>
+    </section>
+        <!-- footer -->
+         <footer>
+            <p id="copyright"> &copy; my portfolio website - August 2025, all rights reserved to &reg; oreo cafe</p>
+            <div class="icon uparrow">
+                    <a href="#container"><i class="fa-solid fa-angle-up brands"></i></a>
+                 </div>
+         </footer>
+
+    </div>
+
+</body>
+<script>
+  AOS.init();
+</script>
+
+</html>

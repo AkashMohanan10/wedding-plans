@@ -1,0 +1,84 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* full screen height */
+}
+
+/* Login box */
+.main {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;          /* responsive width */
+  max-width: 350px;    /* limit on big screens */
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+/* Image */
+.main img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Heading */
+.heading {
+  font-size: 1.5rem; /* scales better */
+  font-weight: bold;
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+.main input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  background: orange;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: darkorange;
+}
+
+/* 📱 Mobile responsive tweaks */
+@media (max-width: 500px) {
+  .heading {
+    font-size: 1.2rem;
+  }
+  .main {
+    padding: 15px;
+  }
+  .main input, button {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}

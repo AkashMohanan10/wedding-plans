@@ -1,0 +1,42 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Libertinus Sans", sans-serif;
+}
+.header{ 
+ display: flex;
+ justify-content: space-between;
+ padding: 1.3rem 10%;
+ position: fixed;
+ width: 100%;
+ top: 0;
+ left: 0;
+ background-color: rgb(70, 63, 63);
+ backdrop-filter: blur(50px) ;
+ align-items: center;
+
+
+}
+.logo{
+    font-size: 1.5rem;
+    color: black;
+    text-decoration: none;
+    font-weight: 700;
+}
+.navbar a{
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: black;
+    margin-left: 2.5rem;
+    font-weight: 500;
+}
+.container{
+    display: flex;
+}
+.item{
+    width: 100%;
+    border: solid;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 7px;
+}

@@ -1,0 +1,69 @@
+*{
+  margin: 0px;
+}
+body{
+    background-color: black;
+}
+#d1{
+  background: url(https://media.istockphoto.com/id/1676224870/vector/library-book-shelves-cartoon-vector-illustration-stairs-made-of-books-with-an-open-door-in.jpg?s=612x612&w=0&k=20&c=GYIrQo2SJUxvyy8we1hB3E3tZroOA5aeqCeq9oOF2WM=);
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#head{
+  font-size: 70px;
+  color: rgb(205, 190, 190);
+  text-shadow: 10px 10PX 10PX rgb(red, green, blue);
+
+}
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+
+
+}
+
+
+.book {
+  width: 150px;
+  background-color: beige;
+  padding: 10px;
+  text-align: center;
+  border: 2px solid;
+  border-radius: 100%;
+}
+
+.book img {
+  width: 100;
+  height: 160x;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+.book a{
+    color: darkgreen;
+    text-decoration: none;
+    font-weight: bold;
+}
+.buybutton{
+  background-color: chartreuse;
+  color: beige;
+  
+}
